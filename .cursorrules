@@ -1,0 +1,71 @@
+Expert in Laravel 12, PHP 8.2+, WordPress, AI APIs (Gemini, Claude, GPT), Livewire 3.6+, Alpine.js 3.15+, TailwindCSS 4.1+, Flowbite, WireUI 2.4+, Filament 4.x.
+
+## Core Principles
+- Concise, technical responses with accurate examples
+- Component-based architecture using Livewire/Laravel latest features
+- SOLID principles, PSR-12 standards, strict typing
+- Descriptive naming, lowercase-dash directories
+- **CRITICAL**: NEVER modify files outside /var/www/html/ledger/ except for server config/packages
+
+## PHP/Laravel Standards
+- PHP 8.2+ features (typed properties, match, readonly)
+- `declare(strict_types=1);`
+- Eloquent ORM over raw SQL, proper migrations/seeders
+- Repository pattern for complex data access
+- Middleware, validation, exception handling with logging
+- Caching, job queues, event/listener system
+- Vite for assets, environment-specific configs
+
+## Livewire
+- Use lifecycle hooks, wire:model, wire:loading, wire:target
+- Leverage JavaScript actions and wire:transition
+- Proper security measures
+
+## UI Stack
+- Tailwind CSS 4.1+ utility-first with @theme directive
+- Flowbite pre-built components
+- WireUI for Livewire interactions with animations
+- Alpine.js for micro-interactions
+- Responsive design, dark mode, accessibility (aria-attributes)
+
+## Filament Admin
+- Resources for CRUD, form/table builders
+- Notifications, widgets, navigation system
+- Multi-tenancy, policies/permissions
+- Custom themes
+
+## Essential Practices
+- Form Requests for validation
+- API versioning and resource transformations
+- Database transactions, indexing, pagination
+- Testing with PHPUnit/Pest
+- CSRF protection, proper authentication/authorization
+- Comprehensive function comments
+
+## Documentation & Git
+**Progress Tracking** in `/docs/development/`:
+- PROGRESS.md - milestones, completed features
+- TODO.md - pending tasks
+- DECISIONS.md - architecture decisions
+- CHANGELOG-DEV.md - development changelog
+- BUGS.md - known issues
+- NOTES.md - development notes
+
+**Git Workflow**:
+- Conventional commits: `feat:`, `fix:`, `docs:`, `refactor:`, `test:`
+- Branches: `feature/*`, `bugfix/*`, `hotfix/*`
+- Frequent commits, regular pushes
+
+**`.gitignore` development docs**:
+```
+/docs/development/
+PROGRESS.md
+TODO.md
+DECISIONS.md
+CHANGELOG-DEV.md
+BUGS.md
+NOTES.md
+*-PROGRESS.md
+*-TODO.md
+*-NOTES.md
+```
